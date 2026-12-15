@@ -1,0 +1,6991 @@
+{
+  "id": "ethereal_016",
+  "title_ar": "ethereal 016",
+  "title_en": "Ethereal 016",
+  "category": "nature",
+  "difficulty": "hard",
+  "fill_mode": "painterly",
+  "artwork_color_file": "artwork_color.webp",
+  "color_alignment_shift": [
+    4,
+    -4
+  ],
+  "reward_coins": 120,
+  "canvas_size": [
+    900,
+    1600
+  ],
+  "sdf_size": [
+    1800,
+    3200
+  ],
+  "total_regions": 293,
+  "total_colors": 10,
+  "min_region_area_actual": 361,
+  "palette": [
+    {
+      "color_id": 1,
+      "hex": "#5A555A",
+      "rgb": [
+        90,
+        85,
+        90
+      ],
+      "region_count": 6,
+      "total_area": 563783
+    },
+    {
+      "color_id": 2,
+      "hex": "#552022",
+      "rgb": [
+        85,
+        32,
+        34
+      ],
+      "region_count": 82,
+      "total_area": 338881
+    },
+    {
+      "color_id": 3,
+      "hex": "#32272C",
+      "rgb": [
+        50,
+        39,
+        44
+      ],
+      "region_count": 137,
+      "total_area": 303577
+    },
+    {
+      "color_id": 4,
+      "hex": "#977A72",
+      "rgb": [
+        151,
+        122,
+        114
+      ],
+      "region_count": 2,
+      "total_area": 157988
+    },
+    {
+      "color_id": 5,
+      "hex": "#5D7B82",
+      "rgb": [
+        93,
+        123,
+        130
+      ],
+      "region_count": 29,
+      "total_area": 26846
+    },
+    {
+      "color_id": 6,
+      "hex": "#A4322E",
+      "rgb": [
+        164,
+        50,
+        46
+      ],
+      "region_count": 12,
+      "total_area": 20666
+    },
+    {
+      "color_id": 7,
+      "hex": "#6C443B",
+      "rgb": [
+        108,
+        68,
+        59
+      ],
+      "region_count": 11,
+      "total_area": 19394
+    },
+    {
+      "color_id": 8,
+      "hex": "#B68474",
+      "rgb": [
+        182,
+        132,
+        116
+      ],
+      "region_count": 10,
+      "total_area": 6563
+    },
+    {
+      "color_id": 9,
+      "hex": "#9FC4C9",
+      "rgb": [
+        159,
+        196,
+        201
+      ],
+      "region_count": 3,
+      "total_area": 1669
+    },
+    {
+      "color_id": 10,
+      "hex": "#CB7864",
+      "rgb": [
+        203,
+        120,
+        100
+      ],
+      "region_count": 1,
+      "total_area": 633
+    }
+  ],
+  "regions": [
+    {
+      "region_id": 1,
+      "color_id": 1,
+      "area": 549337,
+      "center": [
+        759,
+        944
+      ],
+      "inscribed_radius": 140.33,
+      "bbox": [
+        0,
+        0,
+        899,
+        1189
+      ],
+      "neighbors": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13,
+        15,
+        18,
+        24,
+        29,
+        34,
+        38,
+        45,
+        49,
+        52,
+        54,
+        60,
+        64,
+        65,
+        72,
+        74,
+        78,
+        79,
+        88,
+        89,
+        91,
+        94,
+        99,
+        100,
+        101,
+        102,
+        103,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        129,
+        130,
+        132,
+        134,
+        135,
+        141,
+        147,
+        149,
+        150,
+        151,
+        153,
+        155,
+        178,
+        184,
+        197,
+        199,
+        200,
+        204,
+        205,
+        212,
+        213,
+        215,
+        217
+      ]
+    },
+    {
+      "region_id": 2,
+      "color_id": 3,
+      "area": 1472,
+      "center": [
+        717,
+        73
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        699,
+        0,
+        764,
+        121
+      ],
+      "neighbors": [
+        1
+      ]
+    },
+    {
+      "region_id": 3,
+      "color_id": 5,
+      "area": 456,
+      "center": [
+        421,
+        153
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        389,
+        143,
+        435,
+        172
+      ],
+      "neighbors": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "region_id": 4,
+      "color_id": 5,
+      "area": 1064,
+      "center": [
+        412,
+        165
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        358,
+        145,
+        427,
+        175
+      ],
+      "neighbors": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "region_id": 5,
+      "color_id": 5,
+      "area": 1506,
+      "center": [
+        370,
+        172
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        301,
+        154,
+        395,
+        188
+      ],
+      "neighbors": [
+        1,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "region_id": 6,
+      "color_id": 4,
+      "area": 157312,
+      "center": [
+        502,
+        630
+      ],
+      "inscribed_radius": 117.33,
+      "bbox": [
+        282,
+        163,
+        752,
+        778
+      ],
+      "neighbors": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        19,
+        21,
+        22,
+        25,
+        26,
+        27,
+        28,
+        30,
+        31,
+        32,
+        34,
+        35,
+        40,
+        41,
+        42,
+        43,
+        46,
+        48,
+        53,
+        55,
+        59,
+        62,
+        67,
+        68,
+        70,
+        72,
+        73,
+        75,
+        76,
+        81,
+        82,
+        84,
+        85,
+        87,
+        90,
+        94,
+        95,
+        96,
+        100,
+        104,
+        109,
+        113
+      ]
+    },
+    {
+      "region_id": 7,
+      "color_id": 5,
+      "area": 1259,
+      "center": [
+        297,
+        175
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        270,
+        166,
+        365,
+        200
+      ],
+      "neighbors": [
+        1,
+        5,
+        6,
+        8,
+        9
+      ]
+    },
+    {
+      "region_id": 8,
+      "color_id": 5,
+      "area": 2398,
+      "center": [
+        326,
+        197
+      ],
+      "inscribed_radius": 18.0,
+      "bbox": [
+        280,
+        178,
+        358,
+        231
+      ],
+      "neighbors": [
+        6,
+        7,
+        9,
+        14
+      ]
+    },
+    {
+      "region_id": 9,
+      "color_id": 5,
+      "area": 1049,
+      "center": [
+        272,
+        219
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        256,
+        186,
+        311,
+        251
+      ],
+      "neighbors": [
+        1,
+        7,
+        8,
+        13,
+        14,
+        20
+      ]
+    },
+    {
+      "region_id": 10,
+      "color_id": 5,
+      "area": 1680,
+      "center": [
+        489,
+        222
+      ],
+      "inscribed_radius": 14.33,
+      "bbox": [
+        455,
+        204,
+        534,
+        241
+      ],
+      "neighbors": [
+        6,
+        11,
+        12,
+        16
+      ]
+    },
+    {
+      "region_id": 11,
+      "color_id": 5,
+      "area": 1247,
+      "center": [
+        565,
+        226
+      ],
+      "inscribed_radius": 9.33,
+      "bbox": [
+        515,
+        215,
+        607,
+        258
+      ],
+      "neighbors": [
+        6,
+        10,
+        16
+      ]
+    },
+    {
+      "region_id": 12,
+      "color_id": 3,
+      "area": 1913,
+      "center": [
+        433,
+        239
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        397,
+        217,
+        467,
+        273
+      ],
+      "neighbors": [
+        6,
+        10,
+        16,
+        21,
+        23,
+        27
+      ]
+    },
+    {
+      "region_id": 13,
+      "color_id": 5,
+      "area": 1322,
+      "center": [
+        257,
+        284
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        243,
+        219,
+        273,
+        310
+      ],
+      "neighbors": [
+        1,
+        9,
+        15,
+        20,
+        26,
+        36,
+        39
+      ]
+    },
+    {
+      "region_id": 14,
+      "color_id": 5,
+      "area": 835,
+      "center": [
+        279,
+        240
+      ],
+      "inscribed_radius": 9.67,
+      "bbox": [
+        268,
+        221,
+        323,
+        266
+      ],
+      "neighbors": [
+        6,
+        8,
+        9,
+        17,
+        20,
+        26
+      ]
+    },
+    {
+      "region_id": 15,
+      "color_id": 5,
+      "area": 1043,
+      "center": [
+        244,
+        297
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        226,
+        221,
+        256,
+        312
+      ],
+      "neighbors": [
+        1,
+        13,
+        18,
+        29,
+        37,
+        39
+      ]
+    },
+    {
+      "region_id": 16,
+      "color_id": 3,
+      "area": 4846,
+      "center": [
+        514,
+        248
+      ],
+      "inscribed_radius": 20.67,
+      "bbox": [
+        435,
+        227,
+        610,
+        280
+      ],
+      "neighbors": [
+        6,
+        10,
+        11,
+        12,
+        27
+      ]
+    },
+    {
+      "region_id": 17,
+      "color_id": 3,
+      "area": 442,
+      "center": [
+        291,
+        251
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        282,
+        232,
+        316,
+        261
+      ],
+      "neighbors": [
+        6,
+        14,
+        26
+      ]
+    },
+    {
+      "region_id": 18,
+      "color_id": 5,
+      "area": 460,
+      "center": [
+        227,
+        259
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        220,
+        231,
+        240,
+        276
+      ],
+      "neighbors": [
+        1,
+        15,
+        24,
+        29
+      ]
+    },
+    {
+      "region_id": 19,
+      "color_id": 3,
+      "area": 540,
+      "center": [
+        375,
+        246
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        338,
+        240,
+        391,
+        255
+      ],
+      "neighbors": [
+        6,
+        21,
+        22
+      ]
+    },
+    {
+      "region_id": 20,
+      "color_id": 5,
+      "area": 378,
+      "center": [
+        266,
+        265
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        259,
+        241,
+        273,
+        277
+      ],
+      "neighbors": [
+        9,
+        13,
+        14,
+        26
+      ]
+    },
+    {
+      "region_id": 21,
+      "color_id": 3,
+      "area": 948,
+      "center": [
+        372,
+        272
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        357,
+        243,
+        406,
+        297
+      ],
+      "neighbors": [
+        6,
+        12,
+        19,
+        22,
+        23,
+        30,
+        31
+      ]
+    },
+    {
+      "region_id": 22,
+      "color_id": 3,
+      "area": 748,
+      "center": [
+        354,
+        263
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        335,
+        251,
+        374,
+        280
+      ],
+      "neighbors": [
+        6,
+        19,
+        21,
+        30
+      ]
+    },
+    {
+      "region_id": 23,
+      "color_id": 3,
+      "area": 450,
+      "center": [
+        380,
+        285
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        372,
+        256,
+        400,
+        293
+      ],
+      "neighbors": [
+        12,
+        21,
+        27,
+        31
+      ]
+    },
+    {
+      "region_id": 24,
+      "color_id": 9,
+      "area": 363,
+      "center": [
+        214,
+        269
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        205,
+        257,
+        223,
+        286
+      ],
+      "neighbors": [
+        1,
+        18,
+        29
+      ]
+    },
+    {
+      "region_id": 25,
+      "color_id": 3,
+      "area": 366,
+      "center": [
+        308,
+        278
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        299,
+        259,
+        319,
+        290
+      ],
+      "neighbors": [
+        6,
+        28,
+        30,
+        33
+      ]
+    },
+    {
+      "region_id": 26,
+      "color_id": 3,
+      "area": 573,
+      "center": [
+        274,
+        292
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        265,
+        259,
+        284,
+        308
+      ],
+      "neighbors": [
+        6,
+        13,
+        14,
+        17,
+        20,
+        28,
+        36
+      ]
+    },
+    {
+      "region_id": 27,
+      "color_id": 3,
+      "area": 1856,
+      "center": [
+        449,
+        274
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        396,
+        260,
+        493,
+        287
+      ],
+      "neighbors": [
+        6,
+        12,
+        16,
+        23,
+        31,
+        32
+      ]
+    },
+    {
+      "region_id": 28,
+      "color_id": 3,
+      "area": 375,
+      "center": [
+        294,
+        290
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        282,
+        273,
+        302,
+        299
+      ],
+      "neighbors": [
+        6,
+        25,
+        26,
+        33,
+        36
+      ]
+    },
+    {
+      "region_id": 29,
+      "color_id": 9,
+      "area": 746,
+      "center": [
+        217,
+        295
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        198,
+        276,
+        235,
+        315
+      ],
+      "neighbors": [
+        1,
+        15,
+        18,
+        24,
+        37,
+        38
+      ]
+    },
+    {
+      "region_id": 30,
+      "color_id": 3,
+      "area": 1458,
+      "center": [
+        341,
+        296
+      ],
+      "inscribed_radius": 16.67,
+      "bbox": [
+        316,
+        275,
+        365,
+        317
+      ],
+      "neighbors": [
+        6,
+        21,
+        22,
+        25,
+        31,
+        33,
+        40,
+        42
+      ]
+    },
+    {
+      "region_id": 31,
+      "color_id": 3,
+      "area": 1555,
+      "center": [
+        399,
+        300
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        361,
+        275,
+        425,
+        316
+      ],
+      "neighbors": [
+        6,
+        21,
+        23,
+        27,
+        30,
+        32,
+        35,
+        40
+      ]
+    },
+    {
+      "region_id": 32,
+      "color_id": 3,
+      "area": 460,
+      "center": [
+        437,
+        291
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        415,
+        284,
+        474,
+        297
+      ],
+      "neighbors": [
+        6,
+        27,
+        31,
+        35
+      ]
+    },
+    {
+      "region_id": 33,
+      "color_id": 3,
+      "area": 416,
+      "center": [
+        310,
+        299
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        299,
+        283,
+        323,
+        313
+      ],
+      "neighbors": [
+        25,
+        28,
+        30,
+        36,
+        42
+      ]
+    },
+    {
+      "region_id": 34,
+      "color_id": 3,
+      "area": 447,
+      "center": [
+        705,
+        310
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        691,
+        288,
+        716,
+        330
+      ],
+      "neighbors": [
+        1,
+        6
+      ]
+    },
+    {
+      "region_id": 35,
+      "color_id": 3,
+      "area": 1000,
+      "center": [
+        434,
+        305
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        385,
+        294,
+        462,
+        326
+      ],
+      "neighbors": [
+        6,
+        31,
+        32,
+        43
+      ]
+    },
+    {
+      "region_id": 36,
+      "color_id": 3,
+      "area": 859,
+      "center": [
+        293,
+        313
+      ],
+      "inscribed_radius": 13.67,
+      "bbox": [
+        273,
+        297,
+        309,
+        335
+      ],
+      "neighbors": [
+        13,
+        26,
+        28,
+        33,
+        39,
+        42,
+        44,
+        48
+      ]
+    },
+    {
+      "region_id": 37,
+      "color_id": 3,
+      "area": 380,
+      "center": [
+        239,
+        316
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        226,
+        300,
+        247,
+        325
+      ],
+      "neighbors": [
+        15,
+        29,
+        38,
+        39,
+        47
+      ]
+    },
+    {
+      "region_id": 38,
+      "color_id": 3,
+      "area": 608,
+      "center": [
+        220,
+        323
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        208,
+        303,
+        236,
+        341
+      ],
+      "neighbors": [
+        1,
+        29,
+        37,
+        45,
+        47,
+        49
+      ]
+    },
+    {
+      "region_id": 39,
+      "color_id": 3,
+      "area": 871,
+      "center": [
+        260,
+        322
+      ],
+      "inscribed_radius": 13.67,
+      "bbox": [
+        246,
+        308,
+        276,
+        348
+      ],
+      "neighbors": [
+        13,
+        15,
+        36,
+        37,
+        44,
+        47,
+        50
+      ]
+    },
+    {
+      "region_id": 40,
+      "color_id": 3,
+      "area": 523,
+      "center": [
+        362,
+        319
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        335,
+        309,
+        381,
+        327
+      ],
+      "neighbors": [
+        6,
+        30,
+        31,
+        42,
+        46
+      ]
+    },
+    {
+      "region_id": 41,
+      "color_id": 3,
+      "area": 601,
+      "center": [
+        531,
+        356
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        523,
+        310,
+        563,
+        378
+      ],
+      "neighbors": [
+        6,
+        55
+      ]
+    },
+    {
+      "region_id": 42,
+      "color_id": 3,
+      "area": 599,
+      "center": [
+        326,
+        327
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        306,
+        310,
+        336,
+        344
+      ],
+      "neighbors": [
+        6,
+        30,
+        33,
+        36,
+        40,
+        46,
+        48
+      ]
+    },
+    {
+      "region_id": 43,
+      "color_id": 3,
+      "area": 452,
+      "center": [
+        399,
+        331
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        380,
+        317,
+        434,
+        336
+      ],
+      "neighbors": [
+        6,
+        35
+      ]
+    },
+    {
+      "region_id": 44,
+      "color_id": 3,
+      "area": 664,
+      "center": [
+        280,
+        337
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        268,
+        321,
+        292,
+        358
+      ],
+      "neighbors": [
+        36,
+        39,
+        48,
+        50,
+        51
+      ]
+    },
+    {
+      "region_id": 45,
+      "color_id": 5,
+      "area": 376,
+      "center": [
+        203,
+        336
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        195,
+        321,
+        213,
+        349
+      ],
+      "neighbors": [
+        1,
+        38,
+        49
+      ]
+    },
+    {
+      "region_id": 46,
+      "color_id": 2,
+      "area": 387,
+      "center": [
+        341,
+        331
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        330,
+        322,
+        357,
+        346
+      ],
+      "neighbors": [
+        6,
+        40,
+        42
+      ]
+    },
+    {
+      "region_id": 47,
+      "color_id": 3,
+      "area": 511,
+      "center": [
+        238,
+        337
+      ],
+      "inscribed_radius": 9.67,
+      "bbox": [
+        226,
+        324,
+        252,
+        355
+      ],
+      "neighbors": [
+        37,
+        38,
+        39,
+        49,
+        50
+      ]
+    },
+    {
+      "region_id": 48,
+      "color_id": 3,
+      "area": 664,
+      "center": [
+        304,
+        343
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        291,
+        327,
+        318,
+        361
+      ],
+      "neighbors": [
+        6,
+        36,
+        42,
+        44,
+        51,
+        53
+      ]
+    },
+    {
+      "region_id": 49,
+      "color_id": 3,
+      "area": 454,
+      "center": [
+        219,
+        355
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        203,
+        333,
+        229,
+        363
+      ],
+      "neighbors": [
+        1,
+        38,
+        45,
+        47,
+        50,
+        54,
+        56
+      ]
+    },
+    {
+      "region_id": 50,
+      "color_id": 3,
+      "area": 1054,
+      "center": [
+        248,
+        362
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        229,
+        342,
+        278,
+        376
+      ],
+      "neighbors": [
+        39,
+        44,
+        47,
+        49,
+        51,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "region_id": 51,
+      "color_id": 4,
+      "area": 676,
+      "center": [
+        291,
+        368
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        277,
+        352,
+        304,
+        384
+      ],
+      "neighbors": [
+        44,
+        48,
+        50,
+        53,
+        57,
+        59
+      ]
+    },
+    {
+      "region_id": 52,
+      "color_id": 5,
+      "area": 373,
+      "center": [
+        189,
+        368
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        176,
+        355,
+        203,
+        386
+      ],
+      "neighbors": [
+        1,
+        54
+      ]
+    },
+    {
+      "region_id": 53,
+      "color_id": 3,
+      "area": 663,
+      "center": [
+        316,
+        372
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        302,
+        353,
+        328,
+        390
+      ],
+      "neighbors": [
+        6,
+        48,
+        51,
+        59
+      ]
+    },
+    {
+      "region_id": 54,
+      "color_id": 5,
+      "area": 707,
+      "center": [
+        180,
+        398
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        172,
+        356,
+        212,
+        412
+      ],
+      "neighbors": [
+        1,
+        49,
+        52,
+        56,
+        60
+      ]
+    },
+    {
+      "region_id": 55,
+      "color_id": 8,
+      "area": 719,
+      "center": [
+        510,
+        390
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        488,
+        356,
+        527,
+        422
+      ],
+      "neighbors": [
+        6,
+        41
+      ]
+    },
+    {
+      "region_id": 56,
+      "color_id": 3,
+      "area": 835,
+      "center": [
+        219,
+        377
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        196,
+        363,
+        236,
+        390
+      ],
+      "neighbors": [
+        49,
+        50,
+        54,
+        58,
+        60
+      ]
+    },
+    {
+      "region_id": 57,
+      "color_id": 3,
+      "area": 795,
+      "center": [
+        265,
+        383
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        250,
+        366,
+        281,
+        403
+      ],
+      "neighbors": [
+        50,
+        51,
+        58,
+        59,
+        61,
+        63
+      ]
+    },
+    {
+      "region_id": 58,
+      "color_id": 3,
+      "area": 573,
+      "center": [
+        240,
+        391
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        230,
+        374,
+        254,
+        408
+      ],
+      "neighbors": [
+        50,
+        56,
+        57,
+        60,
+        63
+      ]
+    },
+    {
+      "region_id": 59,
+      "color_id": 8,
+      "area": 879,
+      "center": [
+        288,
+        399
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        270,
+        380,
+        307,
+        415
+      ],
+      "neighbors": [
+        6,
+        51,
+        53,
+        57,
+        61,
+        66,
+        67
+      ]
+    },
+    {
+      "region_id": 60,
+      "color_id": 3,
+      "area": 826,
+      "center": [
+        223,
+        399
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        186,
+        388,
+        236,
+        409
+      ],
+      "neighbors": [
+        1,
+        54,
+        56,
+        58,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "region_id": 61,
+      "color_id": 3,
+      "area": 361,
+      "center": [
+        266,
+        409
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        255,
+        396,
+        277,
+        422
+      ],
+      "neighbors": [
+        57,
+        59,
+        63,
+        66
+      ]
+    },
+    {
+      "region_id": 62,
+      "color_id": 3,
+      "area": 2435,
+      "center": [
+        429,
+        454
+      ],
+      "inscribed_radius": 15.33,
+      "bbox": [
+        394,
+        397,
+        483,
+        481
+      ],
+      "neighbors": [
+        6,
+        73
+      ]
+    },
+    {
+      "region_id": 63,
+      "color_id": 3,
+      "area": 890,
+      "center": [
+        243,
+        419
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        222,
+        403,
+        264,
+        439
+      ],
+      "neighbors": [
+        57,
+        58,
+        60,
+        61,
+        65,
+        66,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "region_id": 64,
+      "color_id": 5,
+      "area": 777,
+      "center": [
+        168,
+        429
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        156,
+        407,
+        223,
+        437
+      ],
+      "neighbors": [
+        1,
+        60,
+        65
+      ]
+    },
+    {
+      "region_id": 65,
+      "color_id": 3,
+      "area": 592,
+      "center": [
+        207,
+        430
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        199,
+        410,
+        229,
+        451
+      ],
+      "neighbors": [
+        1,
+        60,
+        63,
+        64,
+        69,
+        74
+      ]
+    },
+    {
+      "region_id": 66,
+      "color_id": 2,
+      "area": 932,
+      "center": [
+        277,
+        428
+      ],
+      "inscribed_radius": 13.33,
+      "bbox": [
+        260,
+        411,
+        292,
+        455
+      ],
+      "neighbors": [
+        59,
+        61,
+        63,
+        67,
+        70
+      ]
+    },
+    {
+      "region_id": 67,
+      "color_id": 3,
+      "area": 648,
+      "center": [
+        299,
+        423
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        291,
+        411,
+        346,
+        451
+      ],
+      "neighbors": [
+        6,
+        59,
+        66,
+        70
+      ]
+    },
+    {
+      "region_id": 68,
+      "color_id": 3,
+      "area": 654,
+      "center": [
+        683,
+        457
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        674,
+        416,
+        691,
+        477
+      ],
+      "neighbors": [
+        6
+      ]
+    },
+    {
+      "region_id": 69,
+      "color_id": 3,
+      "area": 491,
+      "center": [
+        226,
+        437
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        212,
+        424,
+        236,
+        455
+      ],
+      "neighbors": [
+        63,
+        65,
+        71,
+        74
+      ]
+    },
+    {
+      "region_id": 70,
+      "color_id": 3,
+      "area": 2559,
+      "center": [
+        303,
+        459
+      ],
+      "inscribed_radius": 19.33,
+      "bbox": [
+        251,
+        428,
+        365,
+        481
+      ],
+      "neighbors": [
+        6,
+        63,
+        66,
+        67,
+        71,
+        76,
+        79
+      ]
+    },
+    {
+      "region_id": 71,
+      "color_id": 3,
+      "area": 815,
+      "center": [
+        243,
+        450
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        230,
+        430,
+        272,
+        474
+      ],
+      "neighbors": [
+        63,
+        69,
+        70,
+        74,
+        77,
+        79
+      ]
+    },
+    {
+      "region_id": 72,
+      "color_id": 3,
+      "area": 703,
+      "center": [
+        740,
+        474
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        727,
+        435,
+        750,
+        494
+      ],
+      "neighbors": [
+        1,
+        6
+      ]
+    },
+    {
+      "region_id": 73,
+      "color_id": 3,
+      "area": 575,
+      "center": [
+        404,
+        454
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        364,
+        445,
+        415,
+        486
+      ],
+      "neighbors": [
+        6,
+        62,
+        75,
+        83
+      ]
+    },
+    {
+      "region_id": 74,
+      "color_id": 3,
+      "area": 1342,
+      "center": [
+        212,
+        462
+      ],
+      "inscribed_radius": 10.67,
+      "bbox": [
+        188,
+        450,
+        231,
+        512
+      ],
+      "neighbors": [
+        1,
+        65,
+        69,
+        71,
+        77,
+        78,
+        80,
+        88,
+        89
+      ]
+    },
+    {
+      "region_id": 75,
+      "color_id": 3,
+      "area": 813,
+      "center": [
+        356,
+        482
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        336,
+        449,
+        398,
+        489
+      ],
+      "neighbors": [
+        6,
+        73,
+        76,
+        79,
+        83,
+        85,
+        86
+      ]
+    },
+    {
+      "region_id": 76,
+      "color_id": 3,
+      "area": 1037,
+      "center": [
+        331,
+        478
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        292,
+        451,
+        378,
+        488
+      ],
+      "neighbors": [
+        6,
+        70,
+        75,
+        79
+      ]
+    },
+    {
+      "region_id": 77,
+      "color_id": 3,
+      "area": 978,
+      "center": [
+        253,
+        481
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        230,
+        456,
+        266,
+        499
+      ],
+      "neighbors": [
+        71,
+        74,
+        79,
+        80
+      ]
+    },
+    {
+      "region_id": 78,
+      "color_id": 3,
+      "area": 889,
+      "center": [
+        182,
+        489
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        168,
+        464,
+        194,
+        532
+      ],
+      "neighbors": [
+        1,
+        74,
+        88
+      ]
+    },
+    {
+      "region_id": 79,
+      "color_id": 3,
+      "area": 13412,
+      "center": [
+        299,
+        519
+      ],
+      "inscribed_radius": 31.33,
+      "bbox": [
+        263,
+        464,
+        369,
+        768
+      ],
+      "neighbors": [
+        1,
+        70,
+        71,
+        75,
+        76,
+        77,
+        80,
+        85,
+        86,
+        92,
+        97,
+        98,
+        102,
+        104,
+        107,
+        108,
+        111,
+        112
+      ]
+    },
+    {
+      "region_id": 80,
+      "color_id": 3,
+      "area": 2231,
+      "center": [
+        238,
+        514
+      ],
+      "inscribed_radius": 17.33,
+      "bbox": [
+        208,
+        470,
+        265,
+        531
+      ],
+      "neighbors": [
+        74,
+        77,
+        79,
+        89,
+        91,
+        92,
+        93
+      ]
+    },
+    {
+      "region_id": 81,
+      "color_id": 7,
+      "area": 587,
+      "center": [
+        491,
+        487
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        473,
+        477,
+        518,
+        499
+      ],
+      "neighbors": [
+        6,
+        87
+      ]
+    },
+    {
+      "region_id": 82,
+      "color_id": 3,
+      "area": 1057,
+      "center": [
+        377,
+        504
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        369,
+        484,
+        391,
+        571
+      ],
+      "neighbors": [
+        6,
+        83,
+        85
+      ]
+    },
+    {
+      "region_id": 83,
+      "color_id": 3,
+      "area": 415,
+      "center": [
+        366,
+        494
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        354,
+        483,
+        378,
+        524
+      ],
+      "neighbors": [
+        73,
+        75,
+        82,
+        85
+      ]
+    },
+    {
+      "region_id": 84,
+      "color_id": 7,
+      "area": 781,
+      "center": [
+        695,
+        505
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        672,
+        485,
+        705,
+        541
+      ],
+      "neighbors": [
+        6,
+        90
+      ]
+    },
+    {
+      "region_id": 85,
+      "color_id": 3,
+      "area": 3130,
+      "center": [
+        355,
+        542
+      ],
+      "inscribed_radius": 17.0,
+      "bbox": [
+        333,
+        489,
+        386,
+        641
+      ],
+      "neighbors": [
+        6,
+        75,
+        79,
+        82,
+        83,
+        86,
+        98,
+        104
+      ]
+    },
+    {
+      "region_id": 86,
+      "color_id": 3,
+      "area": 434,
+      "center": [
+        341,
+        503
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        329,
+        489,
+        349,
+        538
+      ],
+      "neighbors": [
+        75,
+        79,
+        85
+      ]
+    },
+    {
+      "region_id": 87,
+      "color_id": 8,
+      "area": 805,
+      "center": [
+        477,
+        505
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        459,
+        487,
+        493,
+        520
+      ],
+      "neighbors": [
+        6,
+        81
+      ]
+    },
+    {
+      "region_id": 88,
+      "color_id": 3,
+      "area": 514,
+      "center": [
+        185,
+        512
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        176,
+        499,
+        193,
+        544
+      ],
+      "neighbors": [
+        1,
+        74,
+        78,
+        89
+      ]
+    },
+    {
+      "region_id": 89,
+      "color_id": 3,
+      "area": 1041,
+      "center": [
+        201,
+        524
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        186,
+        502,
+        216,
+        568
+      ],
+      "neighbors": [
+        1,
+        74,
+        80,
+        88,
+        91
+      ]
+    },
+    {
+      "region_id": 90,
+      "color_id": 3,
+      "area": 875,
+      "center": [
+        692,
+        541
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        661,
+        515,
+        705,
+        556
+      ],
+      "neighbors": [
+        6,
+        84,
+        94,
+        95,
+        100
+      ]
+    },
+    {
+      "region_id": 91,
+      "color_id": 3,
+      "area": 1700,
+      "center": [
+        220,
+        553
+      ],
+      "inscribed_radius": 13.67,
+      "bbox": [
+        205,
+        521,
+        284,
+        594
+      ],
+      "neighbors": [
+        1,
+        80,
+        89,
+        93,
+        97,
+        102
+      ]
+    },
+    {
+      "region_id": 92,
+      "color_id": 3,
+      "area": 737,
+      "center": [
+        261,
+        539
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        237,
+        522,
+        279,
+        551
+      ],
+      "neighbors": [
+        79,
+        80,
+        93,
+        97
+      ]
+    },
+    {
+      "region_id": 93,
+      "color_id": 3,
+      "area": 766,
+      "center": [
+        254,
+        575
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        230,
+        530,
+        273,
+        584
+      ],
+      "neighbors": [
+        80,
+        91,
+        92,
+        97
+      ]
+    },
+    {
+      "region_id": 94,
+      "color_id": 3,
+      "area": 941,
+      "center": [
+        691,
+        566
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        678,
+        532,
+        714,
+        584
+      ],
+      "neighbors": [
+        1,
+        6,
+        90,
+        100
+      ]
+    },
+    {
+      "region_id": 95,
+      "color_id": 10,
+      "area": 633,
+      "center": [
+        646,
+        550
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        627,
+        535,
+        661,
+        567
+      ],
+      "neighbors": [
+        6,
+        90,
+        96
+      ]
+    },
+    {
+      "region_id": 96,
+      "color_id": 8,
+      "area": 432,
+      "center": [
+        623,
+        553
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        607,
+        537,
+        636,
+        561
+      ],
+      "neighbors": [
+        6,
+        95
+      ]
+    },
+    {
+      "region_id": 97,
+      "color_id": 3,
+      "area": 899,
+      "center": [
+        274,
+        565
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        245,
+        546,
+        290,
+        580
+      ],
+      "neighbors": [
+        79,
+        91,
+        92,
+        93,
+        102
+      ]
+    },
+    {
+      "region_id": 98,
+      "color_id": 3,
+      "area": 713,
+      "center": [
+        346,
+        573
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        332,
+        547,
+        366,
+        622
+      ],
+      "neighbors": [
+        79,
+        85,
+        104
+      ]
+    },
+    {
+      "region_id": 99,
+      "color_id": 5,
+      "area": 528,
+      "center": [
+        129,
+        595
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        125,
+        550,
+        136,
+        619
+      ],
+      "neighbors": [
+        1,
+        101,
+        105
+      ]
+    },
+    {
+      "region_id": 100,
+      "color_id": 7,
+      "area": 2551,
+      "center": [
+        658,
+        637
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        644,
+        554,
+        681,
+        705
+      ],
+      "neighbors": [
+        1,
+        6,
+        90,
+        94,
+        103,
+        106,
+        110
+      ]
+    },
+    {
+      "region_id": 101,
+      "color_id": 8,
+      "area": 657,
+      "center": [
+        140,
+        579
+      ],
+      "inscribed_radius": 6.67,
+      "bbox": [
+        134,
+        555,
+        147,
+        617
+      ],
+      "neighbors": [
+        1,
+        99,
+        105
+      ]
+    },
+    {
+      "region_id": 102,
+      "color_id": 3,
+      "area": 3996,
+      "center": [
+        273,
+        615
+      ],
+      "inscribed_radius": 24.0,
+      "bbox": [
+        222,
+        569,
+        311,
+        639
+      ],
+      "neighbors": [
+        1,
+        79,
+        91,
+        97,
+        107
+      ]
+    },
+    {
+      "region_id": 103,
+      "color_id": 1,
+      "area": 893,
+      "center": [
+        677,
+        615
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        666,
+        586,
+        704,
+        665
+      ],
+      "neighbors": [
+        1,
+        100,
+        106
+      ]
+    },
+    {
+      "region_id": 104,
+      "color_id": 3,
+      "area": 1644,
+      "center": [
+        344,
+        687
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        331,
+        595,
+        378,
+        711
+      ],
+      "neighbors": [
+        6,
+        79,
+        85,
+        98,
+        109,
+        111
+      ]
+    },
+    {
+      "region_id": 105,
+      "color_id": 8,
+      "area": 362,
+      "center": [
+        137,
+        641
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        130,
+        610,
+        142,
+        648
+      ],
+      "neighbors": [
+        1,
+        99,
+        101
+      ]
+    },
+    {
+      "region_id": 106,
+      "color_id": 1,
+      "area": 1582,
+      "center": [
+        688,
+        678
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        671,
+        623,
+        702,
+        706
+      ],
+      "neighbors": [
+        1,
+        100,
+        103
+      ]
+    },
+    {
+      "region_id": 107,
+      "color_id": 3,
+      "area": 462,
+      "center": [
+        279,
+        650
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        251,
+        632,
+        301,
+        670
+      ],
+      "neighbors": [
+        1,
+        79,
+        102
+      ]
+    },
+    {
+      "region_id": 108,
+      "color_id": 3,
+      "area": 532,
+      "center": [
+        309,
+        677
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        300,
+        648,
+        318,
+        689
+      ],
+      "neighbors": [
+        1,
+        79
+      ]
+    },
+    {
+      "region_id": 109,
+      "color_id": 7,
+      "area": 7464,
+      "center": [
+        408,
+        762
+      ],
+      "inscribed_radius": 24.67,
+      "bbox": [
+        353,
+        674,
+        482,
+        848
+      ],
+      "neighbors": [
+        1,
+        6,
+        104,
+        111,
+        118,
+        120,
+        125
+      ]
+    },
+    {
+      "region_id": 110,
+      "color_id": 3,
+      "area": 789,
+      "center": [
+        654,
+        715
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        638,
+        684,
+        666,
+        755
+      ],
+      "neighbors": [
+        1,
+        100,
+        115
+      ]
+    },
+    {
+      "region_id": 111,
+      "color_id": 3,
+      "area": 1153,
+      "center": [
+        362,
+        740
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        345,
+        693,
+        383,
+        797
+      ],
+      "neighbors": [
+        79,
+        104,
+        109,
+        112,
+        114,
+        118
+      ]
+    },
+    {
+      "region_id": 112,
+      "color_id": 3,
+      "area": 1891,
+      "center": [
+        339,
+        765
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        274,
+        713,
+        373,
+        787
+      ],
+      "neighbors": [
+        1,
+        79,
+        111,
+        114
+      ]
+    },
+    {
+      "region_id": 113,
+      "color_id": 8,
+      "area": 415,
+      "center": [
+        586,
+        734
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        578,
+        718,
+        598,
+        753
+      ],
+      "neighbors": [
+        1,
+        6
+      ]
+    },
+    {
+      "region_id": 114,
+      "color_id": 3,
+      "area": 20035,
+      "center": [
+        362,
+        843
+      ],
+      "inscribed_radius": 49.0,
+      "bbox": [
+        249,
+        735,
+        463,
+        917
+      ],
+      "neighbors": [
+        1,
+        111,
+        112,
+        118,
+        126,
+        132,
+        136,
+        141,
+        148,
+        149,
+        152
+      ]
+    },
+    {
+      "region_id": 115,
+      "color_id": 5,
+      "area": 502,
+      "center": [
+        636,
+        766
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        629,
+        737,
+        651,
+        792
+      ],
+      "neighbors": [
+        1,
+        110,
+        121
+      ]
+    },
+    {
+      "region_id": 116,
+      "color_id": 5,
+      "area": 536,
+      "center": [
+        51,
+        802
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        44,
+        771,
+        74,
+        813
+      ],
+      "neighbors": [
+        1,
+        119
+      ]
+    },
+    {
+      "region_id": 117,
+      "color_id": 9,
+      "area": 560,
+      "center": [
+        141,
+        802
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        130,
+        776,
+        151,
+        823
+      ],
+      "neighbors": [
+        1,
+        119
+      ]
+    },
+    {
+      "region_id": 118,
+      "color_id": 2,
+      "area": 2490,
+      "center": [
+        466,
+        861
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        380,
+        778,
+        477,
+        910
+      ],
+      "neighbors": [
+        109,
+        111,
+        114,
+        120,
+        125,
+        149
+      ]
+    },
+    {
+      "region_id": 119,
+      "color_id": 5,
+      "area": 3673,
+      "center": [
+        92,
+        844
+      ],
+      "inscribed_radius": 19.33,
+      "bbox": [
+        38,
+        792,
+        153,
+        869
+      ],
+      "neighbors": [
+        1,
+        116,
+        117,
+        122,
+        123,
+        124,
+        127,
+        129,
+        131,
+        137,
+        139
+      ]
+    },
+    {
+      "region_id": 120,
+      "color_id": 8,
+      "area": 1317,
+      "center": [
+        482,
+        854
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        474,
+        790,
+        497,
+        904
+      ],
+      "neighbors": [
+        1,
+        109,
+        118,
+        125,
+        149
+      ]
+    },
+    {
+      "region_id": 121,
+      "color_id": 5,
+      "area": 438,
+      "center": [
+        658,
+        824
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        648,
+        791,
+        663,
+        841
+      ],
+      "neighbors": [
+        1,
+        115
+      ]
+    },
+    {
+      "region_id": 122,
+      "color_id": 3,
+      "area": 988,
+      "center": [
+        11,
+        823
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        0,
+        791,
+        45,
+        843
+      ],
+      "neighbors": [
+        1,
+        119,
+        127,
+        128
+      ]
+    },
+    {
+      "region_id": 123,
+      "color_id": 5,
+      "area": 548,
+      "center": [
+        82,
+        813
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        66,
+        801,
+        95,
+        827
+      ],
+      "neighbors": [
+        1,
+        119
+      ]
+    },
+    {
+      "region_id": 124,
+      "color_id": 5,
+      "area": 586,
+      "center": [
+        162,
+        827
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        151,
+        801,
+        173,
+        839
+      ],
+      "neighbors": [
+        1,
+        119
+      ]
+    },
+    {
+      "region_id": 125,
+      "color_id": 8,
+      "area": 529,
+      "center": [
+        479,
+        823
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        471,
+        800,
+        487,
+        851
+      ],
+      "neighbors": [
+        109,
+        118,
+        120
+      ]
+    },
+    {
+      "region_id": 126,
+      "color_id": 2,
+      "area": 427,
+      "center": [
+        422,
+        837
+      ],
+      "inscribed_radius": 4.67,
+      "bbox": [
+        417,
+        830,
+        451,
+        875
+      ],
+      "neighbors": [
+        114
+      ]
+    },
+    {
+      "region_id": 127,
+      "color_id": 3,
+      "area": 1343,
+      "center": [
+        11,
+        859
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        0,
+        830,
+        64,
+        889
+      ],
+      "neighbors": [
+        119,
+        122,
+        128,
+        131,
+        133
+      ]
+    },
+    {
+      "region_id": 128,
+      "color_id": 3,
+      "area": 374,
+      "center": [
+        11,
+        841
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        0,
+        831,
+        36,
+        848
+      ],
+      "neighbors": [
+        122,
+        127
+      ]
+    },
+    {
+      "region_id": 129,
+      "color_id": 5,
+      "area": 1026,
+      "center": [
+        136,
+        860
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        106,
+        837,
+        162,
+        874
+      ],
+      "neighbors": [
+        1,
+        119,
+        134,
+        138,
+        139,
+        142
+      ]
+    },
+    {
+      "region_id": 130,
+      "color_id": 3,
+      "area": 781,
+      "center": [
+        241,
+        852
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        224,
+        836,
+        272,
+        864
+      ],
+      "neighbors": [
+        1,
+        132
+      ]
+    },
+    {
+      "region_id": 131,
+      "color_id": 3,
+      "area": 506,
+      "center": [
+        52,
+        863
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        42,
+        853,
+        71,
+        879
+      ],
+      "neighbors": [
+        119,
+        127,
+        133,
+        137
+      ]
+    },
+    {
+      "region_id": 132,
+      "color_id": 3,
+      "area": 4679,
+      "center": [
+        464,
+        936
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        210,
+        853,
+        477,
+        964
+      ],
+      "neighbors": [
+        1,
+        114,
+        130,
+        135,
+        140,
+        141,
+        144,
+        148,
+        149,
+        152,
+        156,
+        161
+      ]
+    },
+    {
+      "region_id": 133,
+      "color_id": 1,
+      "area": 5491,
+      "center": [
+        25,
+        924
+      ],
+      "inscribed_radius": 23.33,
+      "bbox": [
+        0,
+        856,
+        78,
+        978
+      ],
+      "neighbors": [
+        127,
+        131,
+        137,
+        143,
+        163
+      ]
+    },
+    {
+      "region_id": 134,
+      "color_id": 5,
+      "area": 554,
+      "center": [
+        159,
+        868
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        149,
+        855,
+        181,
+        900
+      ],
+      "neighbors": [
+        1,
+        129,
+        135,
+        138,
+        145
+      ]
+    },
+    {
+      "region_id": 135,
+      "color_id": 3,
+      "area": 699,
+      "center": [
+        186,
+        873
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        173,
+        858,
+        214,
+        891
+      ],
+      "neighbors": [
+        1,
+        132,
+        134,
+        140,
+        145
+      ]
+    },
+    {
+      "region_id": 136,
+      "color_id": 2,
+      "area": 380,
+      "center": [
+        410,
+        873
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        402,
+        861,
+        428,
+        883
+      ],
+      "neighbors": [
+        114
+      ]
+    },
+    {
+      "region_id": 137,
+      "color_id": 3,
+      "area": 1098,
+      "center": [
+        51,
+        889
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        38,
+        862,
+        93,
+        911
+      ],
+      "neighbors": [
+        119,
+        131,
+        133,
+        139,
+        143
+      ]
+    },
+    {
+      "region_id": 138,
+      "color_id": 1,
+      "area": 5595,
+      "center": [
+        97,
+        944
+      ],
+      "inscribed_radius": 20.0,
+      "bbox": [
+        75,
+        866,
+        171,
+        1036
+      ],
+      "neighbors": [
+        129,
+        134,
+        139,
+        142,
+        143,
+        145,
+        146,
+        154,
+        157
+      ]
+    },
+    {
+      "region_id": 139,
+      "color_id": 5,
+      "area": 523,
+      "center": [
+        105,
+        880
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        92,
+        866,
+        116,
+        897
+      ],
+      "neighbors": [
+        119,
+        129,
+        137,
+        138,
+        142,
+        143,
+        146
+      ]
+    },
+    {
+      "region_id": 140,
+      "color_id": 3,
+      "area": 3138,
+      "center": [
+        412,
+        980
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        192,
+        867,
+        455,
+        995
+      ],
+      "neighbors": [
+        132,
+        135,
+        144,
+        145,
+        156,
+        161,
+        168,
+        169
+      ]
+    },
+    {
+      "region_id": 141,
+      "color_id": 3,
+      "area": 1403,
+      "center": [
+        326,
+        902
+      ],
+      "inscribed_radius": 15.0,
+      "bbox": [
+        299,
+        873,
+        371,
+        916
+      ],
+      "neighbors": [
+        1,
+        114,
+        132
+      ]
+    },
+    {
+      "region_id": 142,
+      "color_id": 5,
+      "area": 379,
+      "center": [
+        125,
+        881
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        114,
+        871,
+        142,
+        889
+      ],
+      "neighbors": [
+        129,
+        138,
+        139,
+        146
+      ]
+    },
+    {
+      "region_id": 143,
+      "color_id": 3,
+      "area": 8647,
+      "center": [
+        48,
+        1051
+      ],
+      "inscribed_radius": 26.0,
+      "bbox": [
+        0,
+        874,
+        92,
+        1216
+      ],
+      "neighbors": [
+        133,
+        137,
+        138,
+        139,
+        157,
+        163,
+        170,
+        179,
+        182,
+        185,
+        189,
+        193
+      ]
+    },
+    {
+      "region_id": 144,
+      "color_id": 3,
+      "area": 1109,
+      "center": [
+        273,
+        891
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        234,
+        877,
+        302,
+        921
+      ],
+      "neighbors": [
+        132,
+        140
+      ]
+    },
+    {
+      "region_id": 145,
+      "color_id": 3,
+      "area": 12476,
+      "center": [
+        346,
+        995
+      ],
+      "inscribed_radius": 35.0,
+      "bbox": [
+        151,
+        884,
+        422,
+        1062
+      ],
+      "neighbors": [
+        134,
+        135,
+        138,
+        140,
+        154,
+        168,
+        172,
+        176,
+        179
+      ]
+    },
+    {
+      "region_id": 146,
+      "color_id": 5,
+      "area": 623,
+      "center": [
+        120,
+        909
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        108,
+        885,
+        128,
+        928
+      ],
+      "neighbors": [
+        138,
+        139,
+        142
+      ]
+    },
+    {
+      "region_id": 147,
+      "color_id": 7,
+      "area": 373,
+      "center": [
+        505,
+        905
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        494,
+        891,
+        515,
+        915
+      ],
+      "neighbors": [
+        1,
+        149,
+        151
+      ]
+    },
+    {
+      "region_id": 148,
+      "color_id": 2,
+      "area": 831,
+      "center": [
+        435,
+        915
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        416,
+        902,
+        462,
+        926
+      ],
+      "neighbors": [
+        114,
+        132,
+        149,
+        152
+      ]
+    },
+    {
+      "region_id": 149,
+      "color_id": 2,
+      "area": 860,
+      "center": [
+        481,
+        917
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        460,
+        901,
+        509,
+        930
+      ],
+      "neighbors": [
+        1,
+        114,
+        118,
+        120,
+        132,
+        147,
+        148,
+        151,
+        158,
+        159,
+        161
+      ]
+    },
+    {
+      "region_id": 150,
+      "color_id": 7,
+      "area": 1866,
+      "center": [
+        467,
+        1122
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        462,
+        904,
+        541,
+        1127
+      ],
+      "neighbors": [
+        1,
+        151,
+        153,
+        160,
+        162,
+        173,
+        181,
+        184
+      ]
+    },
+    {
+      "region_id": 151,
+      "color_id": 2,
+      "area": 471,
+      "center": [
+        515,
+        917
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        507,
+        907,
+        530,
+        954
+      ],
+      "neighbors": [
+        1,
+        147,
+        149,
+        150,
+        158,
+        162,
+        165
+      ]
+    },
+    {
+      "region_id": 152,
+      "color_id": 2,
+      "area": 1622,
+      "center": [
+        412,
+        936
+      ],
+      "inscribed_radius": 16.33,
+      "bbox": [
+        373,
+        909,
+        450,
+        952
+      ],
+      "neighbors": [
+        114,
+        132,
+        148
+      ]
+    },
+    {
+      "region_id": 153,
+      "color_id": 2,
+      "area": 830,
+      "center": [
+        544,
+        920
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        535,
+        908,
+        589,
+        994
+      ],
+      "neighbors": [
+        1,
+        150,
+        155,
+        160
+      ]
+    },
+    {
+      "region_id": 154,
+      "color_id": 2,
+      "area": 3121,
+      "center": [
+        224,
+        926
+      ],
+      "inscribed_radius": 6.67,
+      "bbox": [
+        121,
+        913,
+        335,
+        1063
+      ],
+      "neighbors": [
+        138,
+        145,
+        157,
+        179
+      ]
+    },
+    {
+      "region_id": 155,
+      "color_id": 3,
+      "area": 3985,
+      "center": [
+        614,
+        1009
+      ],
+      "inscribed_radius": 18.33,
+      "bbox": [
+        553,
+        919,
+        639,
+        1041
+      ],
+      "neighbors": [
+        1,
+        153,
+        160,
+        174,
+        178
+      ]
+    },
+    {
+      "region_id": 156,
+      "color_id": 3,
+      "area": 3028,
+      "center": [
+        362,
+        938
+      ],
+      "inscribed_radius": 16.33,
+      "bbox": [
+        317,
+        922,
+        470,
+        982
+      ],
+      "neighbors": [
+        132,
+        140,
+        161
+      ]
+    },
+    {
+      "region_id": 157,
+      "color_id": 2,
+      "area": 41564,
+      "center": [
+        187,
+        1033
+      ],
+      "inscribed_radius": 100.33,
+      "bbox": [
+        79,
+        923,
+        325,
+        1169
+      ],
+      "neighbors": [
+        138,
+        143,
+        154,
+        179,
+        182,
+        185
+      ]
+    },
+    {
+      "region_id": 158,
+      "color_id": 2,
+      "area": 674,
+      "center": [
+        509,
+        939
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        498,
+        923,
+        522,
+        964
+      ],
+      "neighbors": [
+        149,
+        151,
+        159,
+        164,
+        165
+      ]
+    },
+    {
+      "region_id": 159,
+      "color_id": 2,
+      "area": 1161,
+      "center": [
+        465,
+        1010
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        451,
+        923,
+        500,
+        1026
+      ],
+      "neighbors": [
+        149,
+        158,
+        161,
+        164,
+        167,
+        173
+      ]
+    },
+    {
+      "region_id": 160,
+      "color_id": 2,
+      "area": 17503,
+      "center": [
+        558,
+        1078
+      ],
+      "inscribed_radius": 57.0,
+      "bbox": [
+        471,
+        926,
+        621,
+        1146
+      ],
+      "neighbors": [
+        150,
+        153,
+        155,
+        174,
+        178,
+        184,
+        188,
+        198,
+        202
+      ]
+    },
+    {
+      "region_id": 161,
+      "color_id": 2,
+      "area": 1711,
+      "center": [
+        444,
+        1007
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        432,
+        929,
+        489,
+        1031
+      ],
+      "neighbors": [
+        132,
+        140,
+        149,
+        156,
+        159,
+        169,
+        172,
+        173,
+        175
+      ]
+    },
+    {
+      "region_id": 162,
+      "color_id": 2,
+      "area": 1336,
+      "center": [
+        504,
+        1025
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        487,
+        935,
+        533,
+        1058
+      ],
+      "neighbors": [
+        150,
+        151,
+        165,
+        166,
+        171,
+        173
+      ]
+    },
+    {
+      "region_id": 163,
+      "color_id": 3,
+      "area": 4710,
+      "center": [
+        25,
+        982
+      ],
+      "inscribed_radius": 26.0,
+      "bbox": [
+        0,
+        941,
+        65,
+        1057
+      ],
+      "neighbors": [
+        133,
+        143,
+        170
+      ]
+    },
+    {
+      "region_id": 164,
+      "color_id": 2,
+      "area": 434,
+      "center": [
+        498,
+        964
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        490,
+        951,
+        507,
+        997
+      ],
+      "neighbors": [
+        158,
+        159,
+        165,
+        166,
+        167
+      ]
+    },
+    {
+      "region_id": 165,
+      "color_id": 7,
+      "area": 501,
+      "center": [
+        517,
+        970
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        498,
+        953,
+        525,
+        988
+      ],
+      "neighbors": [
+        151,
+        158,
+        162,
+        164,
+        166
+      ]
+    },
+    {
+      "region_id": 166,
+      "color_id": 8,
+      "area": 448,
+      "center": [
+        505,
+        984
+      ],
+      "inscribed_radius": 6.67,
+      "bbox": [
+        494,
+        974,
+        512,
+        1019
+      ],
+      "neighbors": [
+        162,
+        164,
+        165,
+        167,
+        171
+      ]
+    },
+    {
+      "region_id": 167,
+      "color_id": 2,
+      "area": 669,
+      "center": [
+        485,
+        999
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        470,
+        981,
+        504,
+        1026
+      ],
+      "neighbors": [
+        159,
+        164,
+        166,
+        171,
+        173
+      ]
+    },
+    {
+      "region_id": 168,
+      "color_id": 1,
+      "area": 885,
+      "center": [
+        401,
+        999
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        382,
+        981,
+        423,
+        1015
+      ],
+      "neighbors": [
+        140,
+        145,
+        169,
+        172
+      ]
+    },
+    {
+      "region_id": 169,
+      "color_id": 2,
+      "area": 426,
+      "center": [
+        424,
+        997
+      ],
+      "inscribed_radius": 9.33,
+      "bbox": [
+        414,
+        985,
+        433,
+        1011
+      ],
+      "neighbors": [
+        140,
+        161,
+        168,
+        172
+      ]
+    },
+    {
+      "region_id": 170,
+      "color_id": 3,
+      "area": 656,
+      "center": [
+        10,
+        1036
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        4,
+        1006,
+        22,
+        1065
+      ],
+      "neighbors": [
+        143,
+        163
+      ]
+    },
+    {
+      "region_id": 171,
+      "color_id": 7,
+      "area": 366,
+      "center": [
+        489,
+        1018
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        482,
+        1007,
+        496,
+        1046
+      ],
+      "neighbors": [
+        162,
+        166,
+        167,
+        173
+      ]
+    },
+    {
+      "region_id": 172,
+      "color_id": 3,
+      "area": 1547,
+      "center": [
+        432,
+        1029
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        391,
+        1012,
+        447,
+        1099
+      ],
+      "neighbors": [
+        145,
+        161,
+        168,
+        169,
+        175,
+        176,
+        177,
+        179,
+        191
+      ]
+    },
+    {
+      "region_id": 173,
+      "color_id": 2,
+      "area": 1368,
+      "center": [
+        469,
+        1038
+      ],
+      "inscribed_radius": 14.67,
+      "bbox": [
+        450,
+        1018,
+        490,
+        1067
+      ],
+      "neighbors": [
+        150,
+        159,
+        161,
+        162,
+        167,
+        171,
+        175,
+        180,
+        181
+      ]
+    },
+    {
+      "region_id": 174,
+      "color_id": 2,
+      "area": 536,
+      "center": [
+        618,
+        1045
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        607,
+        1030,
+        629,
+        1064
+      ],
+      "neighbors": [
+        155,
+        160,
+        178
+      ]
+    },
+    {
+      "region_id": 175,
+      "color_id": 2,
+      "area": 404,
+      "center": [
+        448,
+        1049
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        440,
+        1030,
+        458,
+        1061
+      ],
+      "neighbors": [
+        161,
+        172,
+        173,
+        177,
+        180
+      ]
+    },
+    {
+      "region_id": 176,
+      "color_id": 2,
+      "area": 1211,
+      "center": [
+        373,
+        1060
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        356,
+        1038,
+        396,
+        1083
+      ],
+      "neighbors": [
+        145,
+        172,
+        179
+      ]
+    },
+    {
+      "region_id": 177,
+      "color_id": 3,
+      "area": 950,
+      "center": [
+        426,
+        1067
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        405,
+        1038,
+        440,
+        1105
+      ],
+      "neighbors": [
+        172,
+        175,
+        180,
+        183,
+        191,
+        192
+      ]
+    },
+    {
+      "region_id": 178,
+      "color_id": 3,
+      "area": 2997,
+      "center": [
+        647,
+        1071
+      ],
+      "inscribed_radius": 19.67,
+      "bbox": [
+        620,
+        1039,
+        688,
+        1151
+      ],
+      "neighbors": [
+        1,
+        155,
+        160,
+        174,
+        184
+      ]
+    },
+    {
+      "region_id": 179,
+      "color_id": 3,
+      "area": 64267,
+      "center": [
+        138,
+        1246
+      ],
+      "inscribed_radius": 82.67,
+      "bbox": [
+        0,
+        1050,
+        393,
+        1599
+      ],
+      "neighbors": [
+        143,
+        145,
+        154,
+        157,
+        172,
+        176,
+        185,
+        186,
+        190,
+        193,
+        208,
+        211,
+        216,
+        218,
+        232,
+        238,
+        239
+      ]
+    },
+    {
+      "region_id": 180,
+      "color_id": 3,
+      "area": 939,
+      "center": [
+        453,
+        1074
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        435,
+        1056,
+        473,
+        1090
+      ],
+      "neighbors": [
+        173,
+        175,
+        177,
+        181,
+        183,
+        187
+      ]
+    },
+    {
+      "region_id": 181,
+      "color_id": 3,
+      "area": 886,
+      "center": [
+        460,
+        1098
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        443,
+        1067,
+        485,
+        1123
+      ],
+      "neighbors": [
+        150,
+        173,
+        180,
+        184,
+        187,
+        195
+      ]
+    },
+    {
+      "region_id": 182,
+      "color_id": 3,
+      "area": 370,
+      "center": [
+        60,
+        1081
+      ],
+      "inscribed_radius": 5.0,
+      "bbox": [
+        40,
+        1068,
+        80,
+        1085
+      ],
+      "neighbors": [
+        143,
+        157,
+        185
+      ]
+    },
+    {
+      "region_id": 183,
+      "color_id": 3,
+      "area": 405,
+      "center": [
+        429,
+        1088
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        418,
+        1074,
+        440,
+        1105
+      ],
+      "neighbors": [
+        177,
+        180,
+        187,
+        192
+      ]
+    },
+    {
+      "region_id": 184,
+      "color_id": 2,
+      "area": 82164,
+      "center": [
+        535,
+        1280
+      ],
+      "inscribed_radius": 98.0,
+      "bbox": [
+        382,
+        1075,
+        734,
+        1504
+      ],
+      "neighbors": [
+        1,
+        150,
+        160,
+        178,
+        181,
+        188,
+        195,
+        196,
+        198,
+        202,
+        203,
+        207,
+        215,
+        216,
+        217,
+        220,
+        234,
+        235,
+        237,
+        241,
+        244,
+        246,
+        248,
+        249,
+        250,
+        253,
+        254,
+        257,
+        269,
+        273
+      ]
+    },
+    {
+      "region_id": 185,
+      "color_id": 3,
+      "area": 476,
+      "center": [
+        77,
+        1109
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        68,
+        1080,
+        84,
+        1121
+      ],
+      "neighbors": [
+        143,
+        157,
+        179,
+        182
+      ]
+    },
+    {
+      "region_id": 186,
+      "color_id": 2,
+      "area": 1023,
+      "center": [
+        323,
+        1132
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        299,
+        1086,
+        364,
+        1152
+      ],
+      "neighbors": [
+        179
+      ]
+    },
+    {
+      "region_id": 187,
+      "color_id": 3,
+      "area": 451,
+      "center": [
+        439,
+        1103
+      ],
+      "inscribed_radius": 9.67,
+      "bbox": [
+        426,
+        1087,
+        452,
+        1114
+      ],
+      "neighbors": [
+        180,
+        181,
+        183,
+        192,
+        195
+      ]
+    },
+    {
+      "region_id": 188,
+      "color_id": 7,
+      "area": 682,
+      "center": [
+        605,
+        1128
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        595,
+        1086,
+        623,
+        1142
+      ],
+      "neighbors": [
+        160,
+        184,
+        198
+      ]
+    },
+    {
+      "region_id": 189,
+      "color_id": 3,
+      "area": 2351,
+      "center": [
+        15,
+        1158
+      ],
+      "inscribed_radius": 16.0,
+      "bbox": [
+        0,
+        1096,
+        43,
+        1200
+      ],
+      "neighbors": [
+        143,
+        193,
+        211
+      ]
+    },
+    {
+      "region_id": 190,
+      "color_id": 3,
+      "area": 2151,
+      "center": [
+        374,
+        1149
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        352,
+        1096,
+        390,
+        1226
+      ],
+      "neighbors": [
+        179,
+        191,
+        208,
+        216
+      ]
+    },
+    {
+      "region_id": 191,
+      "color_id": 3,
+      "area": 2276,
+      "center": [
+        363,
+        1232
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        355,
+        1097,
+        405,
+        1245
+      ],
+      "neighbors": [
+        172,
+        177,
+        190,
+        192,
+        194,
+        216
+      ]
+    },
+    {
+      "region_id": 192,
+      "color_id": 3,
+      "area": 456,
+      "center": [
+        423,
+        1115
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        404,
+        1101,
+        434,
+        1127
+      ],
+      "neighbors": [
+        177,
+        183,
+        187,
+        191,
+        194,
+        195,
+        196
+      ]
+    },
+    {
+      "region_id": 193,
+      "color_id": 3,
+      "area": 1073,
+      "center": [
+        57,
+        1221
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        22,
+        1108,
+        62,
+        1232
+      ],
+      "neighbors": [
+        143,
+        179,
+        189,
+        211
+      ]
+    },
+    {
+      "region_id": 194,
+      "color_id": 2,
+      "area": 1869,
+      "center": [
+        397,
+        1201
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        361,
+        1113,
+        416,
+        1259
+      ],
+      "neighbors": [
+        191,
+        192,
+        196,
+        201,
+        214,
+        216,
+        223,
+        229
+      ]
+    },
+    {
+      "region_id": 195,
+      "color_id": 3,
+      "area": 402,
+      "center": [
+        436,
+        1126
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        426,
+        1113,
+        455,
+        1136
+      ],
+      "neighbors": [
+        181,
+        184,
+        187,
+        192,
+        196
+      ]
+    },
+    {
+      "region_id": 196,
+      "color_id": 2,
+      "area": 542,
+      "center": [
+        431,
+        1143
+      ],
+      "inscribed_radius": 9.67,
+      "bbox": [
+        413,
+        1121,
+        442,
+        1157
+      ],
+      "neighbors": [
+        184,
+        192,
+        194,
+        195,
+        201,
+        203
+      ]
+    },
+    {
+      "region_id": 197,
+      "color_id": 3,
+      "area": 391,
+      "center": [
+        781,
+        1144
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        774,
+        1123,
+        798,
+        1155
+      ],
+      "neighbors": [
+        1,
+        205
+      ]
+    },
+    {
+      "region_id": 198,
+      "color_id": 2,
+      "area": 2546,
+      "center": [
+        560,
+        1154
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        545,
+        1126,
+        615,
+        1204
+      ],
+      "neighbors": [
+        160,
+        184,
+        188,
+        202,
+        206,
+        210
+      ]
+    },
+    {
+      "region_id": 199,
+      "color_id": 6,
+      "area": 738,
+      "center": [
+        876,
+        1178
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        858,
+        1133,
+        886,
+        1194
+      ],
+      "neighbors": [
+        1,
+        204,
+        212
+      ]
+    },
+    {
+      "region_id": 200,
+      "color_id": 3,
+      "area": 700,
+      "center": [
+        758,
+        1164
+      ],
+      "inscribed_radius": 9.33,
+      "bbox": [
+        749,
+        1137,
+        773,
+        1187
+      ],
+      "neighbors": [
+        1,
+        204,
+        205,
+        217
+      ]
+    },
+    {
+      "region_id": 201,
+      "color_id": 2,
+      "area": 543,
+      "center": [
+        418,
+        1155
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        411,
+        1139,
+        430,
+        1194
+      ],
+      "neighbors": [
+        194,
+        196,
+        203,
+        209,
+        214
+      ]
+    },
+    {
+      "region_id": 202,
+      "color_id": 7,
+      "area": 955,
+      "center": [
+        534,
+        1154
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        475,
+        1139,
+        548,
+        1163
+      ],
+      "neighbors": [
+        160,
+        184,
+        198
+      ]
+    },
+    {
+      "region_id": 203,
+      "color_id": 3,
+      "area": 2428,
+      "center": [
+        447,
+        1158
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        378,
+        1141,
+        459,
+        1321
+      ],
+      "neighbors": [
+        184,
+        196,
+        201,
+        207,
+        209,
+        216,
+        219,
+        228,
+        231
+      ]
+    },
+    {
+      "region_id": 204,
+      "color_id": 7,
+      "area": 3268,
+      "center": [
+        835,
+        1199
+      ],
+      "inscribed_radius": 17.33,
+      "bbox": [
+        761,
+        1144,
+        869,
+        1224
+      ],
+      "neighbors": [
+        1,
+        199,
+        200,
+        205,
+        212,
+        213,
+        217,
+        224,
+        226
+      ]
+    },
+    {
+      "region_id": 205,
+      "color_id": 2,
+      "area": 377,
+      "center": [
+        779,
+        1167
+      ],
+      "inscribed_radius": 6.33,
+      "bbox": [
+        772,
+        1149,
+        798,
+        1178
+      ],
+      "neighbors": [
+        1,
+        197,
+        200,
+        204
+      ]
+    },
+    {
+      "region_id": 206,
+      "color_id": 2,
+      "area": 642,
+      "center": [
+        586,
+        1165
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        573,
+        1149,
+        601,
+        1179
+      ],
+      "neighbors": [
+        198,
+        210
+      ]
+    },
+    {
+      "region_id": 207,
+      "color_id": 3,
+      "area": 1850,
+      "center": [
+        399,
+        1312
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        383,
+        1150,
+        467,
+        1330
+      ],
+      "neighbors": [
+        184,
+        203,
+        216
+      ]
+    },
+    {
+      "region_id": 208,
+      "color_id": 3,
+      "area": 604,
+      "center": [
+        354,
+        1177
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        345,
+        1150,
+        363,
+        1204
+      ],
+      "neighbors": [
+        179,
+        190,
+        216
+      ]
+    },
+    {
+      "region_id": 209,
+      "color_id": 3,
+      "area": 569,
+      "center": [
+        434,
+        1177
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        423,
+        1163,
+        444,
+        1211
+      ],
+      "neighbors": [
+        201,
+        203,
+        214,
+        219
+      ]
+    },
+    {
+      "region_id": 210,
+      "color_id": 2,
+      "area": 563,
+      "center": [
+        599,
+        1185
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        574,
+        1163,
+        608,
+        1195
+      ],
+      "neighbors": [
+        198,
+        206
+      ]
+    },
+    {
+      "region_id": 211,
+      "color_id": 3,
+      "area": 1348,
+      "center": [
+        38,
+        1210
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        0,
+        1169,
+        59,
+        1244
+      ],
+      "neighbors": [
+        179,
+        189,
+        193,
+        218
+      ]
+    },
+    {
+      "region_id": 212,
+      "color_id": 2,
+      "area": 1407,
+      "center": [
+        888,
+        1194
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        837,
+        1168,
+        899,
+        1228
+      ],
+      "neighbors": [
+        1,
+        199,
+        204,
+        221,
+        225,
+        226
+      ]
+    },
+    {
+      "region_id": 213,
+      "color_id": 2,
+      "area": 540,
+      "center": [
+        807,
+        1183
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        789,
+        1171,
+        818,
+        1207
+      ],
+      "neighbors": [
+        1,
+        204
+      ]
+    },
+    {
+      "region_id": 214,
+      "color_id": 3,
+      "area": 877,
+      "center": [
+        416,
+        1199
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        405,
+        1173,
+        437,
+        1224
+      ],
+      "neighbors": [
+        194,
+        201,
+        209,
+        219,
+        223
+      ]
+    },
+    {
+      "region_id": 215,
+      "color_id": 2,
+      "area": 652,
+      "center": [
+        726,
+        1196
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        706,
+        1177,
+        739,
+        1217
+      ],
+      "neighbors": [
+        1,
+        184,
+        217
+      ]
+    },
+    {
+      "region_id": 216,
+      "color_id": 2,
+      "area": 23210,
+      "center": [
+        315,
+        1298
+      ],
+      "inscribed_radius": 53.0,
+      "bbox": [
+        145,
+        1180,
+        385,
+        1418
+      ],
+      "neighbors": [
+        179,
+        184,
+        190,
+        191,
+        194,
+        203,
+        207,
+        208,
+        229,
+        231,
+        237,
+        238
+      ]
+    },
+    {
+      "region_id": 217,
+      "color_id": 2,
+      "area": 1285,
+      "center": [
+        749,
+        1200
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        727,
+        1186,
+        802,
+        1233
+      ],
+      "neighbors": [
+        1,
+        184,
+        200,
+        204,
+        215,
+        220,
+        222,
+        224
+      ]
+    },
+    {
+      "region_id": 218,
+      "color_id": 3,
+      "area": 6538,
+      "center": [
+        28,
+        1302
+      ],
+      "inscribed_radius": 28.0,
+      "bbox": [
+        0,
+        1191,
+        56,
+        1358
+      ],
+      "neighbors": [
+        179,
+        211,
+        232
+      ]
+    },
+    {
+      "region_id": 219,
+      "color_id": 2,
+      "area": 416,
+      "center": [
+        426,
+        1235
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        418,
+        1203,
+        434,
+        1249
+      ],
+      "neighbors": [
+        203,
+        209,
+        214,
+        223,
+        228
+      ]
+    },
+    {
+      "region_id": 220,
+      "color_id": 2,
+      "area": 9007,
+      "center": [
+        770,
+        1297
+      ],
+      "inscribed_radius": 34.0,
+      "bbox": [
+        715,
+        1203,
+        811,
+        1366
+      ],
+      "neighbors": [
+        184,
+        217,
+        222,
+        224,
+        227,
+        233,
+        235,
+        240
+      ]
+    },
+    {
+      "region_id": 221,
+      "color_id": 2,
+      "area": 845,
+      "center": [
+        889,
+        1217
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        866,
+        1203,
+        899,
+        1263
+      ],
+      "neighbors": [
+        212,
+        225
+      ]
+    },
+    {
+      "region_id": 222,
+      "color_id": 3,
+      "area": 631,
+      "center": [
+        778,
+        1217
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        765,
+        1205,
+        798,
+        1237
+      ],
+      "neighbors": [
+        217,
+        220,
+        224
+      ]
+    },
+    {
+      "region_id": 223,
+      "color_id": 2,
+      "area": 1311,
+      "center": [
+        400,
+        1230
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        386,
+        1207,
+        427,
+        1262
+      ],
+      "neighbors": [
+        194,
+        214,
+        219,
+        228,
+        229
+      ]
+    },
+    {
+      "region_id": 224,
+      "color_id": 3,
+      "area": 996,
+      "center": [
+        790,
+        1232
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        767,
+        1215,
+        823,
+        1264
+      ],
+      "neighbors": [
+        204,
+        217,
+        220,
+        222,
+        225,
+        226,
+        227
+      ]
+    },
+    {
+      "region_id": 225,
+      "color_id": 3,
+      "area": 13154,
+      "center": [
+        854,
+        1327
+      ],
+      "inscribed_radius": 46.0,
+      "bbox": [
+        803,
+        1217,
+        899,
+        1421
+      ],
+      "neighbors": [
+        212,
+        221,
+        224,
+        226,
+        227,
+        230,
+        236,
+        245
+      ]
+    },
+    {
+      "region_id": 226,
+      "color_id": 2,
+      "area": 470,
+      "center": [
+        842,
+        1239
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        824,
+        1221,
+        857,
+        1251
+      ],
+      "neighbors": [
+        204,
+        212,
+        224,
+        225,
+        230
+      ]
+    },
+    {
+      "region_id": 227,
+      "color_id": 2,
+      "area": 2161,
+      "center": [
+        797,
+        1378
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        784,
+        1226,
+        822,
+        1415
+      ],
+      "neighbors": [
+        220,
+        224,
+        225,
+        233,
+        236,
+        240
+      ]
+    },
+    {
+      "region_id": 228,
+      "color_id": 2,
+      "area": 890,
+      "center": [
+        401,
+        1271
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        375,
+        1233,
+        420,
+        1288
+      ],
+      "neighbors": [
+        203,
+        219,
+        223,
+        229,
+        231
+      ]
+    },
+    {
+      "region_id": 229,
+      "color_id": 3,
+      "area": 605,
+      "center": [
+        380,
+        1257
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        366,
+        1243,
+        390,
+        1295
+      ],
+      "neighbors": [
+        194,
+        216,
+        223,
+        228,
+        231
+      ]
+    },
+    {
+      "region_id": 230,
+      "color_id": 3,
+      "area": 368,
+      "center": [
+        855,
+        1264
+      ],
+      "inscribed_radius": 7.0,
+      "bbox": [
+        844,
+        1250,
+        861,
+        1281
+      ],
+      "neighbors": [
+        225,
+        226
+      ]
+    },
+    {
+      "region_id": 231,
+      "color_id": 3,
+      "area": 661,
+      "center": [
+        383,
+        1283
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        368,
+        1272,
+        392,
+        1314
+      ],
+      "neighbors": [
+        203,
+        216,
+        228,
+        229
+      ]
+    },
+    {
+      "region_id": 232,
+      "color_id": 3,
+      "area": 3957,
+      "center": [
+        20,
+        1369
+      ],
+      "inscribed_radius": 21.0,
+      "bbox": [
+        0,
+        1318,
+        42,
+        1479
+      ],
+      "neighbors": [
+        179,
+        218
+      ]
+    },
+    {
+      "region_id": 233,
+      "color_id": 6,
+      "area": 926,
+      "center": [
+        777,
+        1353
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        752,
+        1330,
+        789,
+        1384
+      ],
+      "neighbors": [
+        220,
+        227,
+        240
+      ]
+    },
+    {
+      "region_id": 234,
+      "color_id": 2,
+      "area": 2514,
+      "center": [
+        641,
+        1430
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        619,
+        1341,
+        658,
+        1450
+      ],
+      "neighbors": [
+        184,
+        246,
+        254
+      ]
+    },
+    {
+      "region_id": 235,
+      "color_id": 2,
+      "area": 1561,
+      "center": [
+        715,
+        1376
+      ],
+      "inscribed_radius": 11.33,
+      "bbox": [
+        680,
+        1347,
+        740,
+        1414
+      ],
+      "neighbors": [
+        184,
+        220,
+        240,
+        241,
+        243,
+        246
+      ]
+    },
+    {
+      "region_id": 236,
+      "color_id": 6,
+      "area": 3066,
+      "center": [
+        819,
+        1407
+      ],
+      "inscribed_radius": 18.0,
+      "bbox": [
+        777,
+        1346,
+        844,
+        1441
+      ],
+      "neighbors": [
+        225,
+        227,
+        240,
+        245,
+        258,
+        259
+      ]
+    },
+    {
+      "region_id": 237,
+      "color_id": 2,
+      "area": 10279,
+      "center": [
+        255,
+        1403
+      ],
+      "inscribed_radius": 32.33,
+      "bbox": [
+        174,
+        1347,
+        394,
+        1445
+      ],
+      "neighbors": [
+        184,
+        216,
+        238,
+        242,
+        248,
+        256
+      ]
+    },
+    {
+      "region_id": 238,
+      "color_id": 2,
+      "area": 18886,
+      "center": [
+        157,
+        1542
+      ],
+      "inscribed_radius": 58.0,
+      "bbox": [
+        81,
+        1349,
+        219,
+        1599
+      ],
+      "neighbors": [
+        179,
+        216,
+        237,
+        239,
+        248,
+        256,
+        257,
+        288
+      ]
+    },
+    {
+      "region_id": 239,
+      "color_id": 3,
+      "area": 13043,
+      "center": [
+        59,
+        1568
+      ],
+      "inscribed_radius": 31.33,
+      "bbox": [
+        16,
+        1352,
+        139,
+        1599
+      ],
+      "neighbors": [
+        179,
+        238
+      ]
+    },
+    {
+      "region_id": 240,
+      "color_id": 6,
+      "area": 1742,
+      "center": [
+        773,
+        1394
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        731,
+        1358,
+        786,
+        1432
+      ],
+      "neighbors": [
+        220,
+        227,
+        233,
+        235,
+        236,
+        243,
+        247,
+        251,
+        258
+      ]
+    },
+    {
+      "region_id": 241,
+      "color_id": 6,
+      "area": 1829,
+      "center": [
+        695,
+        1409
+      ],
+      "inscribed_radius": 15.0,
+      "bbox": [
+        669,
+        1361,
+        714,
+        1438
+      ],
+      "neighbors": [
+        184,
+        235,
+        246
+      ]
+    },
+    {
+      "region_id": 242,
+      "color_id": 2,
+      "area": 419,
+      "center": [
+        344,
+        1383
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        334,
+        1372,
+        365,
+        1394
+      ],
+      "neighbors": [
+        237
+      ]
+    },
+    {
+      "region_id": 243,
+      "color_id": 2,
+      "area": 483,
+      "center": [
+        735,
+        1382
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        725,
+        1372,
+        753,
+        1406
+      ],
+      "neighbors": [
+        235,
+        240,
+        246,
+        247
+      ]
+    },
+    {
+      "region_id": 244,
+      "color_id": 2,
+      "area": 2660,
+      "center": [
+        556,
+        1439
+      ],
+      "inscribed_radius": 20.67,
+      "bbox": [
+        534,
+        1375,
+        584,
+        1470
+      ],
+      "neighbors": [
+        184,
+        250,
+        253,
+        262,
+        268,
+        269
+      ]
+    },
+    {
+      "region_id": 245,
+      "color_id": 3,
+      "area": 2348,
+      "center": [
+        883,
+        1414
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        823,
+        1373,
+        899,
+        1446
+      ],
+      "neighbors": [
+        225,
+        236,
+        255,
+        259,
+        260
+      ]
+    },
+    {
+      "region_id": 246,
+      "color_id": 6,
+      "area": 7733,
+      "center": [
+        690,
+        1457
+      ],
+      "inscribed_radius": 20.67,
+      "bbox": [
+        647,
+        1381,
+        783,
+        1546
+      ],
+      "neighbors": [
+        184,
+        234,
+        235,
+        241,
+        243,
+        247,
+        251,
+        252,
+        254,
+        258,
+        261,
+        267,
+        271,
+        272,
+        274,
+        278,
+        280,
+        281,
+        282
+      ]
+    },
+    {
+      "region_id": 247,
+      "color_id": 6,
+      "area": 478,
+      "center": [
+        748,
+        1394
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        736,
+        1381,
+        760,
+        1410
+      ],
+      "neighbors": [
+        240,
+        243,
+        246,
+        251
+      ]
+    },
+    {
+      "region_id": 248,
+      "color_id": 2,
+      "area": 7934,
+      "center": [
+        314,
+        1415
+      ],
+      "inscribed_radius": 27.33,
+      "bbox": [
+        193,
+        1385,
+        408,
+        1503
+      ],
+      "neighbors": [
+        184,
+        237,
+        238,
+        256,
+        257
+      ]
+    },
+    {
+      "region_id": 249,
+      "color_id": 2,
+      "area": 703,
+      "center": [
+        607,
+        1406
+      ],
+      "inscribed_radius": 11.0,
+      "bbox": [
+        596,
+        1389,
+        622,
+        1431
+      ],
+      "neighbors": [
+        184,
+        250,
+        254
+      ]
+    },
+    {
+      "region_id": 250,
+      "color_id": 2,
+      "area": 2616,
+      "center": [
+        586,
+        1424
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        572,
+        1398,
+        634,
+        1516
+      ],
+      "neighbors": [
+        184,
+        244,
+        249,
+        254,
+        262,
+        268,
+        269,
+        270,
+        273,
+        275,
+        277
+      ]
+    },
+    {
+      "region_id": 251,
+      "color_id": 2,
+      "area": 455,
+      "center": [
+        757,
+        1412
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        746,
+        1400,
+        769,
+        1437
+      ],
+      "neighbors": [
+        240,
+        246,
+        247,
+        252,
+        258
+      ]
+    },
+    {
+      "region_id": 252,
+      "color_id": 6,
+      "area": 1349,
+      "center": [
+        746,
+        1439
+      ],
+      "inscribed_radius": 15.67,
+      "bbox": [
+        722,
+        1417,
+        771,
+        1468
+      ],
+      "neighbors": [
+        246,
+        251,
+        258,
+        261,
+        263,
+        267
+      ]
+    },
+    {
+      "region_id": 253,
+      "color_id": 2,
+      "area": 389,
+      "center": [
+        532,
+        1456
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        525,
+        1424,
+        537,
+        1463
+      ],
+      "neighbors": [
+        184,
+        244
+      ]
+    },
+    {
+      "region_id": 254,
+      "color_id": 2,
+      "area": 1910,
+      "center": [
+        636,
+        1462
+      ],
+      "inscribed_radius": 14.33,
+      "bbox": [
+        603,
+        1423,
+        679,
+        1487
+      ],
+      "neighbors": [
+        184,
+        234,
+        246,
+        249,
+        250,
+        270,
+        272
+      ]
+    },
+    {
+      "region_id": 255,
+      "color_id": 3,
+      "area": 952,
+      "center": [
+        886,
+        1446
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        866,
+        1423,
+        899,
+        1469
+      ],
+      "neighbors": [
+        245,
+        260,
+        266
+      ]
+    },
+    {
+      "region_id": 256,
+      "color_id": 2,
+      "area": 706,
+      "center": [
+        202,
+        1440
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        183,
+        1428,
+        219,
+        1454
+      ],
+      "neighbors": [
+        237,
+        238,
+        248
+      ]
+    },
+    {
+      "region_id": 257,
+      "color_id": 2,
+      "area": 34398,
+      "center": [
+        352,
+        1517
+      ],
+      "inscribed_radius": 83.0,
+      "bbox": [
+        207,
+        1431,
+        502,
+        1599
+      ],
+      "neighbors": [
+        184,
+        238,
+        248,
+        273,
+        279,
+        283,
+        286,
+        288,
+        293
+      ]
+    },
+    {
+      "region_id": 258,
+      "color_id": 2,
+      "area": 2077,
+      "center": [
+        774,
+        1493
+      ],
+      "inscribed_radius": 15.33,
+      "bbox": [
+        749,
+        1432,
+        829,
+        1515
+      ],
+      "neighbors": [
+        236,
+        240,
+        246,
+        251,
+        252,
+        259,
+        260,
+        264,
+        267,
+        271
+      ]
+    },
+    {
+      "region_id": 259,
+      "color_id": 6,
+      "area": 435,
+      "center": [
+        828,
+        1439
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        804,
+        1432,
+        850,
+        1445
+      ],
+      "neighbors": [
+        236,
+        245,
+        258,
+        260
+      ]
+    },
+    {
+      "region_id": 260,
+      "color_id": 6,
+      "area": 1188,
+      "center": [
+        862,
+        1454
+      ],
+      "inscribed_radius": 10.0,
+      "bbox": [
+        791,
+        1443,
+        876,
+        1470
+      ],
+      "neighbors": [
+        245,
+        255,
+        258,
+        259,
+        264,
+        265,
+        266
+      ]
+    },
+    {
+      "region_id": 261,
+      "color_id": 2,
+      "area": 706,
+      "center": [
+        721,
+        1468
+      ],
+      "inscribed_radius": 9.33,
+      "bbox": [
+        706,
+        1445,
+        737,
+        1490
+      ],
+      "neighbors": [
+        246,
+        252,
+        263,
+        267
+      ]
+    },
+    {
+      "region_id": 262,
+      "color_id": 2,
+      "area": 643,
+      "center": [
+        583,
+        1461
+      ],
+      "inscribed_radius": 11.67,
+      "bbox": [
+        567,
+        1447,
+        603,
+        1472
+      ],
+      "neighbors": [
+        244,
+        250,
+        268
+      ]
+    },
+    {
+      "region_id": 263,
+      "color_id": 2,
+      "area": 374,
+      "center": [
+        739,
+        1461
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        730,
+        1451,
+        749,
+        1484
+      ],
+      "neighbors": [
+        252,
+        261,
+        267
+      ]
+    },
+    {
+      "region_id": 264,
+      "color_id": 2,
+      "area": 2024,
+      "center": [
+        822,
+        1509
+      ],
+      "inscribed_radius": 13.0,
+      "bbox": [
+        780,
+        1457,
+        835,
+        1552
+      ],
+      "neighbors": [
+        258,
+        260,
+        266,
+        271
+      ]
+    },
+    {
+      "region_id": 265,
+      "color_id": 2,
+      "area": 485,
+      "center": [
+        844,
+        1466
+      ],
+      "inscribed_radius": 6.0,
+      "bbox": [
+        808,
+        1457,
+        866,
+        1472
+      ],
+      "neighbors": [
+        260,
+        266
+      ]
+    },
+    {
+      "region_id": 266,
+      "color_id": 2,
+      "area": 6533,
+      "center": [
+        862,
+        1500
+      ],
+      "inscribed_radius": 29.0,
+      "bbox": [
+        800,
+        1458,
+        899,
+        1599
+      ],
+      "neighbors": [
+        255,
+        260,
+        264,
+        265,
+        271,
+        276,
+        282
+      ]
+    },
+    {
+      "region_id": 267,
+      "color_id": 6,
+      "area": 683,
+      "center": [
+        750,
+        1478
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        735,
+        1462,
+        768,
+        1496
+      ],
+      "neighbors": [
+        246,
+        252,
+        258,
+        261,
+        263
+      ]
+    },
+    {
+      "region_id": 268,
+      "color_id": 3,
+      "area": 608,
+      "center": [
+        589,
+        1479
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        542,
+        1466,
+        612,
+        1488
+      ],
+      "neighbors": [
+        244,
+        250,
+        262,
+        269
+      ]
+    },
+    {
+      "region_id": 269,
+      "color_id": 2,
+      "area": 951,
+      "center": [
+        568,
+        1487
+      ],
+      "inscribed_radius": 10.33,
+      "bbox": [
+        535,
+        1466,
+        581,
+        1505
+      ],
+      "neighbors": [
+        184,
+        244,
+        250,
+        268,
+        273
+      ]
+    },
+    {
+      "region_id": 270,
+      "color_id": 2,
+      "area": 1586,
+      "center": [
+        640,
+        1495
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        593,
+        1480,
+        665,
+        1522
+      ],
+      "neighbors": [
+        250,
+        254,
+        272,
+        275
+      ]
+    },
+    {
+      "region_id": 271,
+      "color_id": 2,
+      "area": 1545,
+      "center": [
+        803,
+        1529
+      ],
+      "inscribed_radius": 14.33,
+      "bbox": [
+        778,
+        1482,
+        817,
+        1556
+      ],
+      "neighbors": [
+        246,
+        258,
+        264,
+        266,
+        282
+      ]
+    },
+    {
+      "region_id": 272,
+      "color_id": 2,
+      "area": 1360,
+      "center": [
+        667,
+        1525
+      ],
+      "inscribed_radius": 12.67,
+      "bbox": [
+        649,
+        1484,
+        684,
+        1549
+      ],
+      "neighbors": [
+        246,
+        254,
+        270,
+        274,
+        275,
+        284
+      ]
+    },
+    {
+      "region_id": 273,
+      "color_id": 2,
+      "area": 3261,
+      "center": [
+        546,
+        1513
+      ],
+      "inscribed_radius": 20.0,
+      "bbox": [
+        432,
+        1491,
+        573,
+        1533
+      ],
+      "neighbors": [
+        184,
+        250,
+        257,
+        269,
+        277,
+        279
+      ]
+    },
+    {
+      "region_id": 274,
+      "color_id": 2,
+      "area": 1101,
+      "center": [
+        692,
+        1528
+      ],
+      "inscribed_radius": 12.0,
+      "bbox": [
+        676,
+        1494,
+        705,
+        1553
+      ],
+      "neighbors": [
+        246,
+        272,
+        278,
+        284,
+        285
+      ]
+    },
+    {
+      "region_id": 275,
+      "color_id": 2,
+      "area": 2828,
+      "center": [
+        600,
+        1539
+      ],
+      "inscribed_radius": 19.33,
+      "bbox": [
+        576,
+        1500,
+        664,
+        1560
+      ],
+      "neighbors": [
+        250,
+        270,
+        272,
+        277,
+        279,
+        284
+      ]
+    },
+    {
+      "region_id": 276,
+      "color_id": 3,
+      "area": 3867,
+      "center": [
+        873,
+        1573
+      ],
+      "inscribed_radius": 27.0,
+      "bbox": [
+        834,
+        1506,
+        899,
+        1599
+      ],
+      "neighbors": [
+        266
+      ]
+    },
+    {
+      "region_id": 277,
+      "color_id": 2,
+      "area": 383,
+      "center": [
+        574,
+        1519
+      ],
+      "inscribed_radius": 8.67,
+      "bbox": [
+        563,
+        1507,
+        590,
+        1534
+      ],
+      "neighbors": [
+        250,
+        273,
+        275,
+        279
+      ]
+    },
+    {
+      "region_id": 278,
+      "color_id": 2,
+      "area": 3395,
+      "center": [
+        737,
+        1579
+      ],
+      "inscribed_radius": 21.0,
+      "bbox": [
+        696,
+        1515,
+        762,
+        1599
+      ],
+      "neighbors": [
+        246,
+        274,
+        280,
+        281,
+        285,
+        287
+      ]
+    },
+    {
+      "region_id": 279,
+      "color_id": 2,
+      "area": 5383,
+      "center": [
+        559,
+        1551
+      ],
+      "inscribed_radius": 19.33,
+      "bbox": [
+        436,
+        1517,
+        645,
+        1581
+      ],
+      "neighbors": [
+        257,
+        273,
+        275,
+        277,
+        283,
+        284,
+        289,
+        290,
+        291
+      ]
+    },
+    {
+      "region_id": 280,
+      "color_id": 6,
+      "area": 499,
+      "center": [
+        729,
+        1527
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        718,
+        1518,
+        738,
+        1562
+      ],
+      "neighbors": [
+        246,
+        278
+      ]
+    },
+    {
+      "region_id": 281,
+      "color_id": 2,
+      "area": 1033,
+      "center": [
+        767,
+        1588
+      ],
+      "inscribed_radius": 7.33,
+      "bbox": [
+        742,
+        1528,
+        776,
+        1599
+      ],
+      "neighbors": [
+        246,
+        278,
+        282
+      ]
+    },
+    {
+      "region_id": 282,
+      "color_id": 3,
+      "area": 2259,
+      "center": [
+        791,
+        1582
+      ],
+      "inscribed_radius": 18.0,
+      "bbox": [
+        762,
+        1528,
+        819,
+        1599
+      ],
+      "neighbors": [
+        246,
+        266,
+        271,
+        281
+      ]
+    },
+    {
+      "region_id": 283,
+      "color_id": 3,
+      "area": 1011,
+      "center": [
+        560,
+        1578
+      ],
+      "inscribed_radius": 5.67,
+      "bbox": [
+        446,
+        1540,
+        568,
+        1585
+      ],
+      "neighbors": [
+        257,
+        279,
+        286,
+        291,
+        292
+      ]
+    },
+    {
+      "region_id": 284,
+      "color_id": 3,
+      "area": 1313,
+      "center": [
+        658,
+        1565
+      ],
+      "inscribed_radius": 14.0,
+      "bbox": [
+        643,
+        1535,
+        677,
+        1594
+      ],
+      "neighbors": [
+        272,
+        274,
+        275,
+        279,
+        285,
+        287,
+        289
+      ]
+    },
+    {
+      "region_id": 285,
+      "color_id": 2,
+      "area": 483,
+      "center": [
+        680,
+        1561
+      ],
+      "inscribed_radius": 8.33,
+      "bbox": [
+        672,
+        1543,
+        698,
+        1575
+      ],
+      "neighbors": [
+        274,
+        278,
+        284,
+        287
+      ]
+    },
+    {
+      "region_id": 286,
+      "color_id": 2,
+      "area": 2026,
+      "center": [
+        491,
+        1569
+      ],
+      "inscribed_radius": 15.0,
+      "bbox": [
+        453,
+        1547,
+        556,
+        1588
+      ],
+      "neighbors": [
+        257,
+        283,
+        292,
+        293
+      ]
+    },
+    {
+      "region_id": 287,
+      "color_id": 3,
+      "area": 1693,
+      "center": [
+        691,
+        1584
+      ],
+      "inscribed_radius": 16.0,
+      "bbox": [
+        604,
+        1560,
+        708,
+        1599
+      ],
+      "neighbors": [
+        278,
+        284,
+        285,
+        289,
+        290
+      ]
+    },
+    {
+      "region_id": 288,
+      "color_id": 2,
+      "area": 547,
+      "center": [
+        224,
+        1591
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        214,
+        1560,
+        236,
+        1599
+      ],
+      "neighbors": [
+        238,
+        257
+      ]
+    },
+    {
+      "region_id": 289,
+      "color_id": 3,
+      "area": 662,
+      "center": [
+        637,
+        1578
+      ],
+      "inscribed_radius": 10.67,
+      "bbox": [
+        608,
+        1567,
+        649,
+        1593
+      ],
+      "neighbors": [
+        279,
+        284,
+        287,
+        290
+      ]
+    },
+    {
+      "region_id": 290,
+      "color_id": 3,
+      "area": 712,
+      "center": [
+        595,
+        1589
+      ],
+      "inscribed_radius": 10.67,
+      "bbox": [
+        575,
+        1573,
+        619,
+        1599
+      ],
+      "neighbors": [
+        279,
+        287,
+        289,
+        291
+      ]
+    },
+    {
+      "region_id": 291,
+      "color_id": 3,
+      "area": 500,
+      "center": [
+        568,
+        1591
+      ],
+      "inscribed_radius": 9.0,
+      "bbox": [
+        547,
+        1579,
+        586,
+        1599
+      ],
+      "neighbors": [
+        279,
+        283,
+        290,
+        292
+      ]
+    },
+    {
+      "region_id": 292,
+      "color_id": 3,
+      "area": 369,
+      "center": [
+        542,
+        1592
+      ],
+      "inscribed_radius": 7.67,
+      "bbox": [
+        521,
+        1584,
+        558,
+        1599
+      ],
+      "neighbors": [
+        283,
+        286,
+        291,
+        293
+      ]
+    },
+    {
+      "region_id": 293,
+      "color_id": 2,
+      "area": 433,
+      "center": [
+        516,
+        1592
+      ],
+      "inscribed_radius": 8.0,
+      "bbox": [
+        489,
+        1585,
+        532,
+        1599
+      ],
+      "neighbors": [
+        257,
+        286,
+        292
+      ]
+    }
+  ]
+}
