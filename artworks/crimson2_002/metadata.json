@@ -1,16 +1,16 @@
 {
   "id": "crimson2_002",
-  "title_ar": "crimson2 002",
-  "title_en": "Crimson2 002",
-  "category": "nature",
-  "difficulty": "hard",
+  "title_ar": "سيدة الفانوس الذهبي",
+  "title_en": "Lady of the Golden Lantern",
+  "category": "crimson",
+  "difficulty": "easy",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
   "color_alignment_shift": [
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 80,
   "canvas_size": [
     900,
     1600

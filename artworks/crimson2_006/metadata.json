@@ -1,8 +1,8 @@
 {
   "id": "crimson2_006",
-  "title_ar": "crimson2 006",
-  "title_en": "Crimson2 006",
-  "category": "nature",
+  "title_ar": "سيدة الشرفة القمرية",
+  "title_en": "Lady of the Moonlit Balcony",
+  "category": "crimson",
   "difficulty": "hard",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
@@ -10,7 +10,7 @@
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 140,
   "canvas_size": [
     900,
     1600

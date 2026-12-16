@@ -1,8 +1,8 @@
 {
   "id": "crimson2_003",
-  "title_ar": "crimson2 003",
-  "title_en": "Crimson2 003",
-  "category": "nature",
+  "title_ar": "أميرة المروحة الملكية",
+  "title_en": "Royal Fan Princess",
+  "category": "crimson",
   "difficulty": "hard",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
@@ -10,7 +10,7 @@
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 140,
   "canvas_size": [
     900,
     1600

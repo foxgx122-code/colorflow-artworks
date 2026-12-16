@@ -1,8 +1,8 @@
 {
   "id": "crimson2_019",
-  "title_ar": "crimson2 019",
-  "title_en": "Crimson2 019",
-  "category": "nature",
+  "title_ar": "سيدة البوابة الحديدية",
+  "title_en": "Lady of the Iron Gate",
+  "category": "crimson",
   "difficulty": "hard",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
@@ -10,7 +10,7 @@
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 140,
   "canvas_size": [
     900,
     1600

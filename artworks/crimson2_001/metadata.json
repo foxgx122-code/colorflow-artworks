@@ -1,8 +1,8 @@
 {
   "id": "crimson2_001",
-  "title_ar": "crimson2 001",
-  "title_en": "Crimson2 001",
-  "category": "nature",
+  "title_ar": "أميرة المظلة القرمزية",
+  "title_en": "Crimson Parasol Princess",
+  "category": "crimson",
   "difficulty": "hard",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
@@ -10,7 +10,7 @@
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 140,
   "canvas_size": [
     900,
     1600

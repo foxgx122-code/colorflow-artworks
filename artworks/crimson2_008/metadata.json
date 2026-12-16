@@ -1,16 +1,16 @@
 {
   "id": "crimson2_008",
-  "title_ar": "crimson2 008",
-  "title_en": "Crimson2 008",
-  "category": "nature",
-  "difficulty": "hard",
+  "title_ar": "حارسة القطة السوداء",
+  "title_en": "Guardian of the Black Cat",
+  "category": "crimson",
+  "difficulty": "medium",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
   "color_alignment_shift": [
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 110,
   "canvas_size": [
     900,
     1600
