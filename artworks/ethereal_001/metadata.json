@@ -1,8 +1,8 @@
 {
   "id": "ethereal_001",
-  "title_ar": "ethereal 001",
-  "title_en": "Ethereal 001",
-  "category": "nature",
+  "title_ar": "أميرة الفراشات الزرقاء",
+  "title_en": "Blue Morpho Butterfly Princess",
+  "category": "ethereal",
   "difficulty": "hard",
   "fill_mode": "painterly",
   "artwork_color_file": "artwork_color.webp",
@@ -10,7 +10,7 @@
     0,
     0
   ],
-  "reward_coins": 120,
+  "reward_coins": 140,
   "canvas_size": [
     900,
     1600
